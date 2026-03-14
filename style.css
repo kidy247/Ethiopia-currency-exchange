@@ -1,0 +1,86 @@
+.body{
+font-family:Arial, sans-serif ;
+background :#f2f2f2 ;
+display: flex;
+justify-content: center;
+align-items: center;
+height:100vh ;
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+width:350px;
+text-align:center;
+}
+
+h2{
+color:#2c7a2c;
+}
+
+input, select, button{
+width:100%;
+padding:10px;
+margin:10px 0;
+font-size:16px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#2c7a2c;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#1e5c1e;
+}
+
+.result{
+font-size:20px;
+font-weight:bold;
+margin-top:15px;
+color:#333;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
